@@ -1,0 +1,5 @@
+print("ganpati bappa moriya")
+print("jay shree ram")
+print("jay jaldevi maa")
+print("jay mahakali maa")
+print("world best mummy i love you maa")
