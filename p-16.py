@@ -1,0 +1,25 @@
+print ("all data types")
+x=20
+print(type(x))
+x="patel"
+print(type(x))
+x=20.5
+print(type(x))
+x=1
+print(type(x))
+x=["aplle","bananana","cherry"]
+print(type(x))
+x=("apple","banana","cherry")
+print(type(x))
+x=range(7)
+print(type(x))
+x={"name,":"dhruvi","age":20}
+print(type(x))
+x=True
+print(type(x))
+x=None
+print(type(x))
+x=bytearray(5)
+print(type(x))
+x=memoryview(bytes(5))
+print(type(x))

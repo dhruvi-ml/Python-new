@@ -1,0 +1,6 @@
+x=str(5)
+y=float(9)
+z=int(23)
+print(x)
+print(y)
+print(z)
